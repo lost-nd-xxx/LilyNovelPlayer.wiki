@@ -1,6 +1,6 @@
 # 大まかな変更履歴
 
-## [v1.0.0](https://github.com/lost-nd-xxx/LilyNovelPlayer/commits/v1.0.0) 2024/05/18
+## [2024/05/18 v1.0.0](https://github.com/lost-nd-xxx/LilyNovelPlayer/commits/v1.0.0)
 * [変更] 文字コードをUTF-8へ変更
 * [追加] 左右反転立ち絵同梱
 * [削除] 立ち絵の`in_window`フォルダ以下を削除
