@@ -4,6 +4,7 @@
 ![Lily Novel Playerのスクリーンショット](https://raw.githubusercontent.com/lost-nd-xxx/LilyNovelPlayer/main/lnp_screenshot.gif)
 * 「ノベルゲームを作れる枠組み的なゴースト＆シェル＆バルーン」です。
   * [詳しくはReadmeを読んでください](https://github.com/lost-nd-xxx/LilyNovelPlayer?tab=readme-ov-file)。
+* 作者: [ろすえん](https://lnx.flop.jp/) & [おもちよいち](https://sites.google.com/view/omochi-yoichi/)
 
 ## 導入方法
 1. [SSP](https://ssp.shillest.net/)を[インストール](https://ssp.shillest.net/howto.html)
