@@ -1,6 +1,6 @@
-# Lily Novel Playerの情報まとめ
+# Lily Novel Player
 
-## Lily Novel Playerとは？
+## 概要
 ![Lily Novel Playerのスクリーンショット](https://raw.githubusercontent.com/lost-nd-xxx/LilyNovelPlayer/main/lnp_screenshot.gif)
 * 「ノベルゲームを作れる枠組み的なゴースト＆シェル＆バルーン」です。
 * 作者: [ろすえん](https://lnx.flop.jp/) & [おもちよいち](https://sites.google.com/view/omochi-yoichi/)
