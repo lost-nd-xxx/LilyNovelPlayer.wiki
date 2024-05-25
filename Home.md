@@ -16,3 +16,6 @@
 ## web版マニュアル
 * [シナリオ制作の手引き](https://lost-nd-xxx.github.io/LilyNovelPlayer/hint.html)
 * [独自タグ一覧](https://lost-nd-xxx.github.io/LilyNovelPlayer/tags.html)
+
+## シナリオ制作例
+* [「りりぷれ ぷろとたいぷ」](https://github.com/lost-nd-xxx/LilyNovelPlayer_Prototype_Scenarios)
