@@ -16,8 +16,3 @@
 ## web版マニュアル
 * [シナリオ制作の手引き](https://lost-nd-xxx.github.io/LilyNovelPlayer/hint.html)
 * [独自タグ一覧](https://lost-nd-xxx.github.io/LilyNovelPlayer/tags.html)
-
-## 何か問題を見つけたら / 連絡先
-なるべく詳しい状況を添えて、以下のいずれかの連絡先からご連絡いただけると助かります。
-* [Issuesに書き込む](https://github.com/lost-nd-xxx/LilyNovelPlayer/issues)
-* [スクリプト＆公開諸々の担当のウェブサイトから連絡する](https://lnx.flop.jp/form/postmail.html)
