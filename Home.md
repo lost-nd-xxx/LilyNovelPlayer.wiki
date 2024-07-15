@@ -11,7 +11,7 @@
 
 ## 更新履歴
 * [[大まかな更新履歴|rough_change_log]]
-* [詳細な更新履歴](https://github.com/lost-nd-xxx/LilyNovelPlayer/commits/main/)
+* [詳細な更新履歴](https://github.com/lost-nd-xxx/LilyNovelPlayer/commits/main/?author=lost-nd-xxx)
 
 ## web版マニュアル
 * [シナリオ制作の手引き](https://lost-nd-xxx.github.io/LilyNovelPlayer/hint.html)
