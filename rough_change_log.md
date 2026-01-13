@@ -1,5 +1,11 @@
 # 大まかな変更履歴
 
+## 2026/01/14
+* [変更] [ベースウェアに応じた画面構築・復旧処理を追加](https://github.com/lost-nd-xxx/LilyNovelPlayer/commit/ec35db3eb11f056180e1be1ff08e7e8a618e83ab)
+* [変更] [LICENCE.md を更新（LNP全体のライセンスを設定）](https://github.com/lost-nd-xxx/LilyNovelPlayer/commit/cab076f56a47637f00342931ac8ed605eb3ac261)
+* [修正] [install.txtのcharset指定の誤りを修正](https://github.com/lost-nd-xxx/LilyNovelPlayer/commit/a51ede26ad25b07eee3e41ae741c33c4b71fbf3e)
+
+
 ## [2024/07/15](https://github.com/lost-nd-xxx/LilyNovelPlayer/commit/f12a3bbe50af08724e65d3f2388dbb451e374871)
 * [変更]音声再生中に最小化するとき、一時停止できるようにした
   * 音声再生中に最小化するとき、SSP本体設定で「最小化時に喋らない」を有効にしている場合でも、音声の再生を一時停止できるようにした
