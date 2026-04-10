@@ -1,5 +1,10 @@
 # 大まかな変更履歴
 
+## 2026/04/11
+* [修正] [新しめのSSPで文字外周のアンチエイリアスが意図しない状態になる問題を修正](https://github.com/lost-nd-xxx/LilyNovelPlayer/commit/00b867254dd32a993bad966ce007b242b5c6d70e)
+  * バルーン画像が完全な透明ではなくなります（R1,G1,B1の黒）
+  * ネットワーク更新では更新されないので、アーカイブ上書き更新が必要です
+
 ## 2026/01/14
 * [変更] [ベースウェアに応じた画面構築・復旧処理を追加](https://github.com/lost-nd-xxx/LilyNovelPlayer/commit/ec35db3eb11f056180e1be1ff08e7e8a618e83ab)
 * [変更] [LICENCE.md を更新（LNP全体のライセンスを設定）](https://github.com/lost-nd-xxx/LilyNovelPlayer/commit/cab076f56a47637f00342931ac8ed605eb3ac261)
